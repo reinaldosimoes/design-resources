@@ -4,6 +4,8 @@
 
 A quality-first, human-reviewed collection of free resources for designers and developers.
 
+Explore [Design Build Launch](https://www.design-build-launch.com/) for independent apps and a browsable library of design and development resources.
+
 [![Contribute](https://img.shields.io/badge/Contributions-Welcome-blue.svg)](https://github.com/reinaldosimoes/design-resources/pulls)
 [![Fork it!](https://img.shields.io/badge/Fork%20it!-green.svg)](https://github.com/reinaldosimoes/design-resources/fork)
 
