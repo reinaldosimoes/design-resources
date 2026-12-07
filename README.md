@@ -354,8 +354,8 @@ Independent contributions are welcome. Resources are selected for usefulness, qu
 - [Freebiesbug](https://freebiesbug.com) - A curated collection of free design resources, including UI kits and templates.
 - [Pixel Buddha](https://pixelbuddha.net) - Free and premium design resources, including UI kits, templates, and mockups.
 - [UI Kitten](https://akveo.github.io/react-native-ui-kitten) - A React Native UI library with customizable UI kits.
-- [Designmodo](https://designmodo.com) - Free and premium UI kits, templates, and design tools.
-- [UIKit](https://getuikit.com) - A lightweight and modular front-end framework for developing fast and powerful web interfaces.
+- [Designmodo](https://designmodo.com/) - Website and email templates with visual builders for newsletters and landing pages.
+- [UIkit](https://getuikit.com/) - A lightweight and modular front-end framework for developing fast and powerful web interfaces.
 - [UI Design Daily](https://www.uidesigndaily.com) - Daily UI design inspiration and free UI kits for various design projects.
 - [Material UI](https://mui.com/material-ui/) - React components for faster and easier web development, based on Material Design.
 - [Figma Community](https://www.figma.com/community) - A collection of free UI kits, templates, and resources shared by the Figma community.
@@ -369,10 +369,10 @@ Independent contributions are welcome. Resources are selected for usefulness, qu
 - [Radix UI](https://www.radix-ui.com) - Open-source, accessible UI primitives for building high-quality React design systems and web apps.
 - [DaisyUI](https://daisyui.com) - A Tailwind CSS component library with styled, themeable UI components for faster development.
 - [Uiverse](https://uiverse.io) - Open-source community library of HTML and CSS UI elements with live previews and one-click copy.
-- [Magic UI](https://magicui.design) - A collection of open-source animated React components built with Tailwind CSS and Framer Motion.
+- [Magic UI](https://magicui.design/) - Free, open-source animated components and effects built with React, TypeScript, Tailwind CSS, and Motion.
 - [Aceternity UI](https://ui.aceternity.com) - Modern React components with stunning animations, built with Tailwind CSS and Framer Motion.
 - [Headless UI](https://headlessui.com) - Completely unstyled, accessible UI components from Tailwind Labs for React and Vue.
-- [Ark UI](https://ark-ui.com) - Headless UI component library that works with React, Vue, and Solid with built-in accessibility.
+- [Ark UI](https://ark-ui.com/) - Accessible, unstyled UI components for React, Vue, Solid, and Svelte.
 - [Park UI](https://park-ui.com) - Beautifully designed components built on Ark UI, with support for multiple CSS frameworks.
 - [HeroUI](https://heroui.com/) - Modern React UI library with first-class support for themes and accessible components.
 - [Tremor](https://www.tremor.so) - React components for building dashboards with charts, tables, and data visualization.
@@ -589,7 +589,7 @@ Independent contributions are welcome. Resources are selected for usefulness, qu
 
 - [Sketch](https://www.sketch.com) - Mac-native UI design tool beloved for its plugin ecosystem and symbols system. Industry standard for app design.
 - [Figma](https://www.figma.com) - Browser-based collaborative design tool with real-time multiplayer editing. The industry standard for product teams.
-- [Affinity Designer](https://www.affinity.studio/graphic-design-software) - Professional vector and raster design software for illustration, branding, and UI work.
+- [Affinity](https://www.affinity.studio/) - Vector design, photo editing, and page layout in one desktop app, free for individuals.
 - [CorelDRAW](https://www.coreldraw.com) - Professional vector graphics suite popular for print design, signage, and technical illustration since 1989.
 - [CorelDRAW Go](https://www.coreldraw.com/en/product/go/) - Browser-based vector design app for graphics, layouts, and illustrations.
 - [Canva](https://www.canva.com) - Drag-and-drop design platform with thousands of templates for non-designers and quick social media assets.
@@ -599,15 +599,14 @@ Independent contributions are welcome. Resources are selected for usefulness, qu
 - [Blender](https://www.blender.org) - Free 3D creation suite covering modeling, rigging, animation, rendering, compositing, and video editing.
 - [Inkscape](https://inkscape.org) - Free open-source vector editor with SVG as native format, great for web graphics and laser cutting.
 - [Krita](https://krita.org) - Free digital painting program designed for concept artists, illustrators, and comic creators.
-- [Vectr](https://vectr.com) - Simple free vector editor with real-time collaboration, runs in browser or as desktop app.
+- [Vectr](https://vectr.com/) - Browser-based vector editor with SVG editing, image vectorization, and real-time collaboration.
 - [Pencil2D](https://www.pencil2d.org) - Lightweight open-source tool for traditional hand-drawn 2D animation with bitmap and vector workflows.
 - [Photopea](https://www.photopea.com) - Free browser-based editor supporting PSD, XCF, Sketch files — no installation needed.
 - [Pixlr](https://pixlr.com) - AI-powered online photo editor with one-click background removal and design templates.
 - [Clip Studio Paint](https://www.clipstudio.net/en) - Industry-leading software for manga, comics, and animation with specialized panel and speech bubble tools.
-- [Affinity Photo](https://www.affinity.studio/photo-editing-software) - Professional photo editing software with RAW processing, retouching, and compositing tools.
 - [Paint.NET](https://paint.net/) - Windows image editor balancing simplicity with powerful features like layers and special effects.
-- [Autodesk SketchBook](https://www.sketchbook.com) - Now free sketching app with a clean interface designed for quick ideation and concept art.
-- [MediBang Paint](https://medibangpaint.com) - Free cross-platform comic and illustration tool with cloud storage and 800+ free tones/brushes.
+- [Sketchbook](https://www.sketchbook.com/) - Drawing and painting app for macOS, Windows, iOS, and Android, with customizable brushes, layers, and guides.
+- [MediBang Paint](https://medibangpaint.com/en/medibangpaint/) - Free comic and illustration app for desktop and mobile, with customizable brushes, screentones, and cloud collaboration.
 - [Tayasui Sketches](https://tayasui.com/sketches) - Realistic drawing app with watercolor, oil paint, and pencil tools that mimic real media.
 - [Sketchable](https://siliconbenders.com/) - Windows drawing app with pen pressure support and a customizable workspace.
 - [Paintstorm Studio](https://www.paintstormstudio.com) - Affordable digital painting software with a powerful brush engine and dynamic brush settings.
@@ -619,7 +618,6 @@ Independent contributions are welcome. Resources are selected for usefulness, qu
 - [Photomator](https://www.pixelmator.com/photomator/) - AI-powered photo editor for Mac with intelligent adjustments, ML-enhanced tools, and RAW support.
 - [Linearity Curve](https://www.linearity.io/curve/) - Professional vector design tool for Mac and iPad with powerful pen tool and auto-trace features.
 - [Linearity Move](https://www.linearity.io/move/) - Animation software that brings vector designs to life with an intuitive timeline and motion paths.
-- [Motiff](https://www.motiff.com) - AI-powered UI design tool with intelligent layout suggestions and design system management.
 - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) - Node-based interface for advanced generative AI image, video, and audio workflows.
 - [Fal.ai](https://fal.ai) - Serverless platform for running AI models at scale — fast inference for Flux, SDXL, and more.
 - [Napkin AI](https://www.napkin.ai) - Transform text into visuals instantly — create diagrams, flowcharts, and infographics with AI.
