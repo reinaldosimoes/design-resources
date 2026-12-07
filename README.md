@@ -2,7 +2,7 @@
 
 # ![Design Resources](assets/readme-banner.png)
 
-A quality-first, human-reviewed collection of free resources for designers and developers.
+Find design assets, interface libraries, learning materials, and tools in one place. Design Resources helps designers and developers choose resources for their next project without starting every search from scratch.
 
 Explore [Design Build Launch](https://www.design-build-launch.com/) for independent apps and a browsable library of design and development resources.
 
@@ -15,7 +15,23 @@ Explore [Design Build Launch](https://www.design-build-launch.com/) for independ
 
 </div>
 
-Independent contributions are welcome. Resources are selected for usefulness, quality, and continued availability, not list size. Resource submissions must come from people who are not affiliated with or paid to promote the resource, and must not be part of an automated or bulk promotional campaign. See the [contribution guidelines](CONTRIBUTING.md) for details.
+## What You'll Find
+
+- **Design assets:** [Fonts](#-fonts), [icons](#-icons), [photos](#-photos), and [illustrations](#-illustrations) for layouts, branding, and presentations.
+- **Interface building blocks:** [Design systems](#-design-systems) and [UI kits](#-ui-kits) for reusable styles and components.
+- **Inspiration and learning:** [Design references](#-design-inspiration), [blogs](#-design-blogs), and [learning resources](#-learning-resources) for exploring ideas and developing skills.
+- **Tools for project work:** [Prototyping](#-prototyping-tools), [collaboration](#-collaboration-tools), and [design software](#-design-tools) for turning ideas into finished work.
+- **A browsable Markdown directory:** Short descriptions and direct links, organized by category and available entirely on GitHub.
+
+## Quick Start
+
+Browse directly on GitHub. No installation is required to use this list.
+
+1. **Choose a category** from the [Table of Contents](#-table-of-contents) that matches what you need.
+2. **Expand the list** by selecting the category's **Browse …** row, then compare the resource descriptions.
+3. **Open a resource** to download an asset, try a tool, or read a guide. Each site sets its own pricing, licensing, and account requirements.
+
+For a first visit, open [Fonts](#-fonts), expand **Browse fonts**, and follow **Google Fonts** to explore typefaces for your project.
 
 ---
 
@@ -623,3 +639,7 @@ Independent contributions are welcome. Resources are selected for usefulness, qu
 - [Napkin AI](https://www.napkin.ai) - Transform text into visuals instantly — create diagrams, flowcharts, and infographics with AI.
 
 </details>
+
+## Contributing
+
+Independent contributions are welcome. Resources are selected for usefulness, quality, and continued availability, not list size. Resource submissions must come from people who are not affiliated with or paid to promote the resource, and must not be part of an automated or bulk promotional campaign. See the [contribution guidelines](CONTRIBUTING.md) for details.
