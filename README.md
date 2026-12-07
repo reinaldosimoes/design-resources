@@ -1,6 +1,6 @@
 <div align="center">
 
-# ![Design Resources](assets/social-preview.png)
+# ![Design Resources](assets/readme-banner.png)
 
 A quality-first, human-reviewed collection of free resources for designers and developers.
 
