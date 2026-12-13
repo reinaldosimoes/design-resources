@@ -312,6 +312,7 @@ For a first visit, open [Fonts](#-fonts), expand **Browse fonts**, and follow **
 
 - [Canva Mockups](https://www.canva.com/mockups/) - Create product, apparel, print, and device mockups from customizable templates.
 - [Screely](https://screely.app/) - Instantly turn a screenshot into a browser mockup.
+- [tasteshot](https://www.tasteshot.me) - Turn a screenshot or screen recording into a clean post image for LinkedIn, X, Instagram or Facebook, right in the browser.
 - [Mockup World](https://www.mockupworld.co) - The biggest source of free photo-realistic mockups online.
 - [Placeit](https://placeit.net) - Create beautiful mockups, design templates, and videos online.
 - [Pixeden](https://www.pixeden.com) - A collection of free and premium graphic design resources.
